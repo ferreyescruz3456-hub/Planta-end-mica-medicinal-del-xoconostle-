@@ -1,0 +1,516 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Xoconostle | Sanando desde raíces</title>
+
+<style>
+:root {
+  --verde: #234b35;
+  --verde2: #386b49;
+  --claro: #eaf2e8;
+  --fondo: #f6f8f3;
+  --texto: #29382e;
+  --dorado: #c6a66b;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.7;
+}
+
+header {
+  background: linear-gradient(135deg, #183c29, #58805a);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+header h1 {
+  font-size: 46px;
+  margin: 0;
+  letter-spacing: 3px;
+}
+
+header p {
+  font-size: 18px;
+}
+
+nav {
+  background: var(--verde);
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #d9e8bd;
+}
+
+.contenedor {
+  max-width: 1100px;
+  margin: auto;
+  padding: 25px;
+}
+
+section {
+  background: white;
+  padding: 30px;
+  margin: 25px 0;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px #1c382015;
+}
+
+h2 {
+  color: var(--verde2);
+  border-bottom: 2px solid #dce8d8;
+  padding-bottom: 10px;
+}
+
+h3 {
+  color: var(--verde2);
+}
+
+p, li {
+  font-size: 16px;
+}
+
+.hero-image {
+  width: 100%;
+  max-height: 430px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 18px;
+}
+
+.tarjeta {
+  background: var(--claro);
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid var(--verde2);
+}
+
+.etiqueta {
+  color: var(--verde2);
+  font-weight: bold;
+}
+
+.nota {
+  background: #f0f5e9;
+  padding: 18px;
+  border-radius: 10px;
+  border-left: 4px solid var(--dorado);
+}
+
+footer {
+  background: var(--verde);
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+footer p {
+  font-size: 14px;
+}
+
+@media(max-width:600px) {
+  header h1 {
+    font-size: 32px;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  section {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <p>PROYECTO ESCOLAR · BOTÁNICA Y CONOCIMIENTO TRADICIONAL</p>
+  <h1>EL XOCONOSTLE</h1>
+  <p>Sanando desde raíces</p>
+  <p>Conocimiento, naturaleza y tradición mexicana</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#origen">Origen</a>
+  <a href="#caracteristicas">Características</a>
+  <a href="#propiedades">Propiedades</a>
+  <a href="#usos">Usos</a>
+  <a href="#cultivo">Cultivo</a>
+  <a href="#conservacion">Conservación</a>
+</nav>
+
+<main class="contenedor">
+
+<section id="inicio">
+  <h2>01. Presentación del xoconostle</h2>
+
+  <img class="hero-image"
+  src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_joconostle.jpg"
+  alt="Planta de xoconostle">
+
+  <p>
+  El xoconostle es un fruto producido por diferentes
+  especies de nopales del género Opuntia. Se distingue
+  por su sabor ácido, su forma redondeada y sus colores
+  que pueden variar entre verde, rosa y rojo.
+  </p>
+
+  <p>
+  Es un recurso natural de gran importancia para México,
+  ya que forma parte de la alimentación, las costumbres
+  y los conocimientos tradicionales de distintas
+  comunidades.
+  </p>
+</section>
+
+<section id="origen">
+  <h2>02. Origen e historia</h2>
+
+  <p>
+  El xoconostle es originario de México y se desarrolla
+  principalmente en regiones áridas y semiáridas.
+  Su aprovechamiento se relaciona con las prácticas
+  alimentarias de las comunidades que han utilizado
+  los nopales durante generaciones.
+  </p>
+
+  <p>
+  Su nombre proviene del náhuatl. Se relaciona con las
+  palabras xococ, que significa agrio, y nochtli,
+  que significa tuna.
+  </p>
+
+  <p>
+  Actualmente se cultiva y aprovecha en diferentes
+  regiones del centro de México.
+  </p>
+</section>
+
+<section id="caracteristicas">
+  <h2>03. Características botánicas</h2>
+
+  <div class="galeria">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_joconostle.jpg"
+    alt="Nopal de xoconostle">
+
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_flower.jpg"
+    alt="Flor de nopal">
+  </div>
+
+  <ul>
+    <li>Es una planta perteneciente a la familia Cactaceae.</li>
+    <li>Crece en forma de arbusto y presenta ramificaciones.</li>
+    <li>Sus tallos son planos y se conocen como pencas o cladodios.</li>
+    <li>Puede presentar espinas en sus ramas.</li>
+    <li>Produce flores que generalmente son amarillas.</li>
+    <li>Sus frutos tienen un sabor ácido característico.</li>
+    <li>Puede resistir condiciones de sequía.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>04. Clasificación científica</h2>
+
+  <div class="tarjetas">
+    <div class="tarjeta">
+      <span class="etiqueta">Reino</span>
+      <p>Plantae</p>
+    </div>
+
+    <div class="tarjeta">
+      <span class="etiqueta">Familia</span>
+      <p>Cactaceae</p>
+    </div>
+
+    <div class="tarjeta">
+      <span class="etiqueta">Género</span>
+      <p>Opuntia</p>
+    </div>
+
+    <div class="tarjeta">
+      <span class="etiqueta">Especie</span>
+      <p>Opuntia joconostle</p>
+    </div>
+  </div>
+
+  <p>
+  Existen diferentes variedades de xoconostle que
+  presentan características distintas en el color,
+  tamaño y apariencia de sus frutos.
+  </p>
+</section>
+
+<section>
+  <h2>05. El fruto y sus partes</h2>
+
+  <img class="hero-image"
+  src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_joconostle.jpg"
+  alt="Fruto de xoconostle">
+
+  <p>El fruto está formado por tres regiones principales:</p>
+
+  <h3>Epicarpio</h3>
+  <p>Es la cubierta exterior o piel que protege al fruto.</p>
+
+  <h3>Mesocarpio</h3>
+  <p>Es la parte carnosa y ácida que se aprovecha como alimento.</p>
+
+  <h3>Endocarpio</h3>
+  <p>Es la región central donde se encuentran las semillas.</p>
+</section>
+
+<section id="propiedades">
+  <h2>06. Propiedades nutricionales</h2>
+
+  <p>
+  El xoconostle contiene componentes nutritivos que
+  contribuyen a su valor como alimento.
+  </p>
+
+  <div class="tarjetas">
+    <div class="tarjeta">
+      <h3>Fibra dietética</h3>
+      <p>Contribuye al funcionamiento normal del sistema digestivo.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>Vitamina C</h3>
+      <p>Participa en el funcionamiento del sistema inmunológico.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>Compuestos fenólicos</h3>
+      <p>Son sustancias vegetales estudiadas por su actividad antioxidante.</p>
+    </div>
+
+    <div class="tarjeta">
+      <h3>Pigmentos naturales</h3>
+      <p>Contribuyen a los colores característicos de algunos frutos.</p>
+    </div>
+  </div>
+
+  <p>
+  Su composición puede cambiar dependiendo de la variedad,
+  la madurez y las condiciones de cultivo.
+  </p>
+</section>
+
+<section id="usos">
+  <h2>07. Usos alimenticios</h2>
+
+  <p>
+  El xoconostle es utilizado en la gastronomía mexicana
+  por su sabor ácido. Puede incorporarse en diferentes
+  preparaciones tradicionales.
+  </p>
+
+  <div class="galeria">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_joconostle.jpg"
+    alt="Xoconostle">
+
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Opuntia_fruit.jpg"
+    alt="Frutos de Opuntia">
+  </div>
+
+  <ul>
+    <li>Salsas y condimentos.</li>
+    <li>Sopas y guisados.</li>
+    <li>Mole de olla.</li>
+    <li>Mermeladas y jaleas.</li>
+    <li>Dulces cristalizados.</li>
+    <li>Bebidas y jugos.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>08. Usos medicinales tradicionales</h2>
+
+  <p>
+  En distintas comunidades mexicanas, el xoconostle
+  ha formado parte de los conocimientos tradicionales
+  relacionados con el cuidado de la salud.
+  </p>
+
+  <p>
+  Tradicionalmente se ha utilizado para atender
+  molestias digestivas y respiratorias, tos y
+  estreñimiento.
+  </p>
+
+  <div class="nota">
+    <strong>Información importante:</strong>
+    Los usos tradicionales no demuestran por sí mismos
+    que el fruto cure enfermedades. No sustituye
+    medicamentos ni atención médica profesional.
+  </div>
+</section>
+
+<section id="cultivo">
+  <h2>09. Cultivo y condiciones ambientales</h2>
+
+  <p>
+  El xoconostle puede desarrollarse en regiones con
+  poca disponibilidad de agua. Es una planta adaptada
+  a condiciones ambientales difíciles.
+  </p>
+
+  <ul>
+    <li>Se desarrolla en regiones semiáridas.</li>
+    <li>Puede crecer en suelos pobres y delgados.</li>
+    <li>Necesita luz solar.</li>
+    <li>Sus pencas almacenan agua.</li>
+    <li>Se puede propagar mediante segmentos de tallo.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>10. Floración y cosecha</h2>
+
+  <p>
+  De acuerdo con la información del Jardín Botánico
+  de la UNAM, la floración de Opuntia joconostle
+  ocurre principalmente entre marzo y mayo.
+  </p>
+
+  <p>
+  La fructificación sucede entre primavera y otoño,
+  aunque los frutos pueden permanecer en la planta
+  durante gran parte del año.
+  </p>
+</section>
+
+<section>
+  <h2>11. Importancia económica y cultural</h2>
+
+  <p>
+  El xoconostle representa un recurso de valor para
+  diferentes comunidades mexicanas. Su producción
+  permite aprovechar los recursos naturales y
+  elaborar productos alimenticios tradicionales.
+  </p>
+
+  <p>
+  También representa una parte importante de la
+  identidad gastronómica y del conocimiento
+  transmitido de generación en generación.
+  </p>
+</section>
+
+<section id="conservacion">
+  <h2>12. Conservación y protección</h2>
+
+  <ul>
+    <li>Evitar la recolección excesiva de frutos.</li>
+    <li>Proteger las plantas que crecen de manera silvestre.</li>
+    <li>Promover cultivos responsables.</li>
+    <li>Cuidar los ecosistemas donde se desarrolla.</li>
+    <li>Compartir los conocimientos tradicionales.</li>
+    <li>Valorar la biodiversidad mexicana.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>13. Conclusión</h2>
+
+  <p>
+  El xoconostle es una planta de gran importancia
+  natural, alimenticia y cultural para México.
+  Sus características, su resistencia a condiciones
+  de sequía y sus diferentes formas de aprovechamiento
+  lo convierten en un recurso valioso.
+  </p>
+
+  <p>
+  Conocer esta planta permite reconocer la riqueza
+  de nuestra biodiversidad y valorar los conocimientos
+  tradicionales de nuestras comunidades. Su cuidado
+  y conservación son fundamentales para las
+  generaciones futuras.
+  </p>
+</section>
+
+<section>
+  <h2>14. Fuentes de consulta</h2>
+
+  <ul>
+    <li>
+      <a href="https://www.infografiasjb.ib.unam.mx/xoconostle.html">
+      Jardín Botánico de la UNAM: Xoconostle.
+      </a>
+    </li>
+
+    <li>
+      <a href="https://www.uaeh.edu.mx/investigacion/productos/5236/food_research_international_46_2012.pdf">
+      Investigación sobre propiedades nutricionales del xoconostle.
+      </a>
+    </li>
+
+    <li>
+      <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11675762/">
+      Revisión científica sobre compuestos del xoconostle.
+      </a>
+    </li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <h2 style="color:white; border:none;">SANANDO DESDE RAÍCES</h2>
+  <p>Conociendo, valorando y protegiendo nuestras plantas medicinales.</p>
+  <p>Proyecto educativo sobre el xoconostle</p>
+  <p>🌵 Naturaleza · Tradición · Conocimiento 🌱</p>
+</footer>
+
+</body>
+</html>
